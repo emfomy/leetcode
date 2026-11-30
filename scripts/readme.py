@@ -17,6 +17,15 @@ LANG = {
     "sh": "Bash",
 }
 
+ICON = {
+    "C": "icons/c.svg",
+    "C++": "icons/cpp.svg",
+    "Go": "icons/go.svg",
+    "Python": "icons/py.svg",
+    "SQL": "icons/sql.svg",
+    "Bash": "icons/sh.svg",
+}
+
 
 def myprint(*args, file=None, **kwargs):
     print(*args, **kwargs)
@@ -93,7 +102,10 @@ def main():
             prob_source = prob["source"]
             prob_difficulty = prob["difficulty"]
             solutions = " ".join(
-                (f"[{lang}]({file})" for lang, file in sorted(prob["solution"].items()))
+                (
+                    f'[![{lang}]({ICON[lang]} "{lang}")]({file})'
+                    for lang, file in sorted(prob["solution"].items())
+                )
             )
             myprint(
                 f"| {prob_num} | [{prob_title}]({prob_source}) | {solutions} | {prob_difficulty} |",
