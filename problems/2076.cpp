@@ -70,30 +70,32 @@ using namespace std;
 
 // Union-Find
 //
-// For each requests (u, v), check if it violate the any restriction (x, y).
-// If not, merge these two groups.
+// Use union find for the friendship.
 //
-// To check the violation, we find the parent of u, v, x, y,
-// and check if p(u) == p(x) && p(v) == p(y) or p(u) == p(y) && p(v) == p(x).
+// For each request (u, v), we check if it violates the any restriction (x, y).
+// (u, v) violate (x, y) if u is friend of x and v is friend of y (or vice versa).
+// We use union-find to compare the parents.
 class Solution {
   struct UnionFind {
     vector<int> parents;
     vector<int> ranks;
 
-    UnionFind(const int n) : parents(n), ranks(n, 1) {  //
+    UnionFind(int n) : parents(n), ranks(n, 0) {  //
       iota(parents.begin(), parents.end(), 0);
     }
 
-    int find(const int x) {
-      if (parents[x] != x) parents[x] = find(parents[x]);
+    int find(int x) {
+      if (parents[x] != x) {
+        parents[x] = find(parents[x]);
+      }
       return parents[x];
     }
 
-    // x, y must be root
-    void uniteRoot(int x, int y) {
-      if (x == y) return;
+    void unite(int x, int y) {
+      x = find(x);
+      y = find(y);
 
-      // Ensure rank(x) > rank(y)
+      // Ensure rank(x) >= rank(y)
       if (ranks[x] < ranks[y]) swap(x, y);
 
       // Merge y into x
@@ -103,41 +105,28 @@ class Solution {
   };
 
  public:
-  vector<bool> friendRequests(int n, vector<vector<int>>& restrictions, vector<vector<int>>& requests) {
-    int l = requests.size();
-
-    // Union Find
+  vector<bool> friendRequests(int n, const vector<vector<int>>& restrictions, const vector<vector<int>>& requests) {
     auto uf = UnionFind(n);
 
-    // Restriction helper
-    // u, v must be root
-    auto checkSuccess = [&](const int u, const int v) {
-      // Edge case
-      if (u == v) return true;
-
-      for (auto& restriction : restrictions) {
-        const int x = uf.find(restriction[0]), y = uf.find(restriction[1]);
-        if ((u == x && v == y) || (u == y && v == x)) return false;
+    auto ans = vector<bool>();
+    ans.reserve(requests.size());
+    for (const auto& request : requests) {
+      const int x = request[0], y = request[1];
+      const int px = uf.find(x), py = uf.find(y);
+      bool ok = true;
+      if (px != py) {  // check only if x and y are not friend
+        for (const auto& restriction : restrictions) {
+          const int pu = uf.find(restriction[0]), pv = uf.find(restriction[1]);
+          if ((px == pu && py == pv) || (px == pv && py == pu)) {
+            ok = false;
+            break;
+          }
+        }
       }
-      return true;
-    };
-
-    // Loop
-    auto successes = vector<bool>();
-    successes.reserve(l);
-    for (auto& request : requests) {
-      const int u = uf.find(request[0]), v = uf.find(request[1]);
-
-      // Check restriction
-      bool success = checkSuccess(u, v);
-      successes.push_back(success);
-
-      // Union u and v
-      if (success) {
-        uf.uniteRoot(u, v);
-      }
+      if (ok) uf.unite(x, y);
+      ans.push_back(ok);
     }
 
-    return successes;
+    return ans;
   }
 };

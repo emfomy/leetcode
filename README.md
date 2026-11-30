@@ -602,6 +602,7 @@ LeetCode Problems' Solutions
 | 1353 | [Maximum Number of Events That Can Be Attended](https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended) | [C++](problems/1353.cpp) [Go](problems/1353.go) | Medium |
 | 1354 | [Construct Target Array With Multiple Sums](https://leetcode.com/problems/construct-target-array-with-multiple-sums) | [C++](problems/1354.cpp) [Go](problems/1354.go) | Hard |
 | 1356 | [Sort Integers by The Number of 1 Bits](https://leetcode.com/problems/sort-integers-by-the-number-of-1-bits) | [C++](problems/1356.cpp) [Go](problems/1356.go) | Easy |
+| 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders) | [C++](problems/1357.cpp) | Medium |
 | 1358 | [Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters) | [C++](problems/1358.cpp) [Go](problems/1358.go) | Medium |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number) | [C++](problems/1365.cpp) | Easy |
 | 1368 | [Minimum Cost to Make at Least One Valid Path in a Grid](https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid) | [Go](problems/1368.go) | Hard |
@@ -822,6 +823,7 @@ LeetCode Problems' Solutions
 | 2110 | [Number of Smooth Descent Periods of a Stock](https://leetcode.com/problems/number-of-smooth-descent-periods-of-a-stock) | [C++](problems/2110.cpp) | Medium |
 | 2115 | [Find All Possible Recipes from Given Supplies](https://leetcode.com/problems/find-all-possible-recipes-from-given-supplies) | [Go](problems/2115.go) | Medium |
 | 2116 | [Check if a Parentheses String Can Be Valid](https://leetcode.com/problems/check-if-a-parentheses-string-can-be-valid) | [Go](problems/2116.go) | Medium |
+| 2124 | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs) | [C++](problems/2124.cpp) | Easy |
 | 2125 | [Number of Laser Beams in a Bank](https://leetcode.com/problems/number-of-laser-beams-in-a-bank) | [C++](problems/2125.cpp) [Go](problems/2125.go) | Medium |
 | 2126 | [Destroying Asteroids](https://leetcode.com/problems/destroying-asteroids) | [C++](problems/2126.cpp) | Medium |
 | 2127 | [Maximum Employees to Be Invited to a Meeting](https://leetcode.com/problems/maximum-employees-to-be-invited-to-a-meeting) | [Go](problems/2127.go) | Hard |
@@ -935,6 +937,7 @@ LeetCode Problems' Solutions
 | 2561 | [Rearranging Fruits](https://leetcode.com/problems/rearranging-fruits) | [C++](problems/2561.cpp) | Hard |
 | 2563 | [Count the Number of Fair Pairs](https://leetcode.com/problems/count-the-number-of-fair-pairs) | [Go](problems/2563.go) | Medium |
 | 2566 | [Maximum Difference by Remapping a Digit](https://leetcode.com/problems/maximum-difference-by-remapping-a-digit) | [Go](problems/2566.go) | Easy |
+| 2567 | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements) | [C++](problems/2567.cpp) | Medium |
 | 2570 | [Merge Two 2D Arrays by Summing Values](https://leetcode.com/problems/merge-two-2d-arrays-by-summing-values) | [Go](problems/2570.go) | Easy |
 | 2571 | [Minimum Operations to Reduce an Integer to 0](https://leetcode.com/problems/minimum-operations-to-reduce-an-integer-to-0) | [C++](problems/2571.cpp) | Medium |
 | 2573 | [Find the String with LCP](https://leetcode.com/problems/find-the-string-with-lcp) | [C++](problems/2573.cpp) | Hard |
@@ -1024,6 +1027,7 @@ LeetCode Problems' Solutions
 | 3024 | [Type of Triangle](https://leetcode.com/problems/type-of-triangle) | [Go](problems/3024.go) | Easy |
 | 3025 | [Find the Number of Ways to Place People I](https://leetcode.com/problems/find-the-number-of-ways-to-place-people-i) | [C++](problems/3025.cpp) | Medium |
 | 3027 | [Find the Number of Ways to Place People II](https://leetcode.com/problems/find-the-number-of-ways-to-place-people-ii) | [C++](problems/3027.cpp) | Medium |
+| 3041 | [Maximize Consecutive Elements in an Array After Modification](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification) | [C++](problems/3041.cpp) | Hard |
 | 3042 | [Count Prefix and Suffix Pairs I](https://leetcode.com/problems/count-prefix-and-suffix-pairs-i) | [Go](problems/3042.go) | Easy |
 | 3043 | [Find the Length of the Longest Common Prefix](https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix) | [C++](problems/3043.cpp) | Medium |
 | 3047 | [Find the Largest Area of Square Inside Two Rectangles](https://leetcode.com/problems/find-the-largest-area-of-square-inside-two-rectangles) | [C++](problems/3047.cpp) | Medium |
@@ -1084,6 +1088,7 @@ LeetCode Problems' Solutions
 | 3318 | [Find X-Sum of All K-Long Subarrays I](https://leetcode.com/problems/find-x-sum-of-all-k-long-subarrays-i) | [C++](problems/3318.cpp) | Easy |
 | 3321 | [Find X-Sum of All K-Long Subarrays II](https://leetcode.com/problems/find-x-sum-of-all-k-long-subarrays-ii) | [C++](problems/3321.cpp) | Hard |
 | 3330 | [Find the Original Typed String I](https://leetcode.com/problems/find-the-original-typed-string-i) | [Go](problems/3330.go) | Easy |
+| 3331 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes) | [C++](problems/3331.cpp) | Medium |
 | 3333 | [Find the Original Typed String II](https://leetcode.com/problems/find-the-original-typed-string-ii) | [Go](problems/3333.go) | Easy |
 | 3335 | [Zero Array Transformation I](https://leetcode.com/problems/zero-array-transformation-i) | [Go](problems/3335.go) | Medium |
 | 3336 | [Find the Number of Subsequences With Equal GCD](https://leetcode.com/problems/find-the-number-of-subsequences-with-equal-gcd) | [C++](problems/3336.cpp) | Hard |
@@ -1101,6 +1106,7 @@ LeetCode Problems' Solutions
 | 3355 | [Total Characters in String After Transformations I](https://leetcode.com/problems/total-characters-in-string-after-transformations-i) | [Go](problems/3355.go) | Medium |
 | 3356 | [Zero Array Transformation II](https://leetcode.com/problems/zero-array-transformation-ii) | [Go](problems/3356.go) | Medium |
 | 3359 | [Find Closest Node to Given Two Nodes](https://leetcode.com/problems/find-closest-node-to-given-two-nodes) | [Go](problems/3359.go) | Medium |
+| 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game) | [C++](problems/3360.cpp) | Easy |
 | 3362 | [Zero Array Transformation III](https://leetcode.com/problems/zero-array-transformation-iii) | [Go](problems/3362.go) | Medium |
 | 3363 | [Find the Maximum Number of Fruits Collected](https://leetcode.com/problems/find-the-maximum-number-of-fruits-collected) | [C++](problems/3363.cpp) | Hard |
 | 3364 | [Minimum Positive Sum Subarray](https://leetcode.com/problems/minimum-positive-sum-subarray) | [C++](problems/3364.cpp) | Easy |
@@ -1117,6 +1123,7 @@ LeetCode Problems' Solutions
 | 3403 | [Find the Lexicographically Largest String From the Box I](https://leetcode.com/problems/find-the-lexicographically-largest-string-from-the-box-i) | [Go](problems/3403.go) | Medium |
 | 3405 | [Count the Number of Arrays with K Matching Adjacent Elements](https://leetcode.com/problems/count-the-number-of-arrays-with-k-matching-adjacent-elements) | [Go](problems/3405.go) | Hard |
 | 3408 | [Design Task Manager](https://leetcode.com/problems/design-task-manager) | [C++](problems/3408.cpp) | Medium |
+| 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products) | [C++](problems/3411.cpp) | Easy |
 | 3414 | [Maximum Score of Non-overlapping Intervals](https://leetcode.com/problems/maximum-score-of-non-overlapping-intervals) | [C++](problems/3414.cpp) | Hard |
 | 3418 | [Maximum Amount of Money Robot Can Earn](https://leetcode.com/problems/maximum-amount-of-money-robot-can-earn) | [C++](problems/3418.cpp) | Medium |
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations) | [C++](problems/3420.cpp) | Hard |
@@ -1251,7 +1258,10 @@ LeetCode Problems' Solutions
 | 3886 | [Sum of Sortable Integers](https://leetcode.com/problems/sum-of-sortable-integers) | [C++](problems/3886.cpp) | Hard |
 | 3903 | [Smallest Stable Index I](https://leetcode.com/problems/smallest-stable-index-i) | [C++](problems/3903.cpp) | Easy |
 | 3904 | [Smallest Stable Index II](https://leetcode.com/problems/smallest-stable-index-ii) | [C++](problems/3904.cpp) | Medium |
+| 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray) | [C++](problems/3934.cpp) | Hard |
 | 3942 | [Minimum Operations to Sort a Permutation](https://leetcode.com/problems/minimum-operations-to-sort-a-permutation) | [C++](problems/3942.cpp) | Medium |
+| 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i) | [C++](problems/3946.cpp) | Medium |
+| 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii) | [C++](problems/3947.cpp) | Medium |
 | 3963 | [Create Grid With Exactly One Path](https://leetcode.com/problems/create-grid-with-exactly-one-path) | [C++](problems/3963.cpp) | Easy |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters) | [C++](problems/3970.cpp) | Medium |
 
