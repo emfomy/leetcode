@@ -4,9 +4,10 @@
 
 using namespace std;
 
-// orders[rank] = original_idx
-// ranks[original_idx] = order
-void sortByIndex(const vector<int> &nums) {
+// label = index into nums (before sorting).
+// orders: rank -> label (which label is at rank k?)
+// ranks:  label -> rank (what rank is label x?)
+void sortByIndex(const vector<int>& nums) {
   const int n = nums.size();
 
   // Sort

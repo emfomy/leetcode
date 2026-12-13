@@ -550,6 +550,9 @@ LeetCode Problems' Solutions
 | 1191 | [K-Concatenation Maximum Sum](https://leetcode.com/problems/k-concatenation-maximum-sum) | [![C++](icons/cpp.svg "C++")](problems/1191.cpp) | Medium |
 | 1198 | [Find Smallest Common Element in All Rows](https://leetcode.com/problems/find-smallest-common-element-in-all-rows) | [![C++](icons/cpp.svg "C++")](problems/1198.cpp) | Medium |
 | 1200 | [Minimum Absolute Difference](https://leetcode.com/problems/minimum-absolute-difference) | [![C++](icons/cpp.svg "C++")](problems/1200.cpp) | Easy |
+| 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii) | [![C++](icons/cpp.svg "C++")](problems/1201.cpp) | Medium |
+| 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps) | [![C++](icons/cpp.svg "C++")](problems/1202.cpp) | Medium |
+| 1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies) | [![C++](icons/cpp.svg "C++")](problems/1203.cpp) | Hard |
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences) | [![Go](icons/go.svg "Go")](problems/1207.go) | Easy |
 | 1209 | [Remove All Adjacent Duplicates in String II](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii) | [![C++](icons/cpp.svg "C++")](problems/1209.cpp) | Medium |
 | 1214 | [Two Sum BSTs](https://leetcode.com/problems/two-sum-bsts) | [![C++](icons/cpp.svg "C++")](problems/1214.cpp) | Medium |
@@ -745,6 +748,7 @@ LeetCode Problems' Solutions
 | 1822 | [Sign of the Product of an Array](https://leetcode.com/problems/sign-of-the-product-of-an-array) | [![Go](icons/go.svg "Go")](problems/1822.go) | Easy |
 | 1833 | [Maximum Ice Cream Bars](https://leetcode.com/problems/maximum-ice-cream-bars) | [![C++](icons/cpp.svg "C++")](problems/1833.cpp) | Medium |
 | 1840 | [Maximum Building Height](https://leetcode.com/problems/maximum-building-height) | [![C++](icons/cpp.svg "C++")](problems/1840.cpp) | Hard |
+| 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters) | [![C++](icons/cpp.svg "C++")](problems/1844.cpp) | Easy |
 | 1846 | [Maximum Element After Decreasing and Rearranging](https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging) | [![C++](icons/cpp.svg "C++")](problems/1846.cpp) | Medium |
 | 1848 | [Minimum Distance to the Target Element](https://leetcode.com/problems/minimum-distance-to-the-target-element) | [![C++](icons/cpp.svg "C++")](problems/1848.cpp) | Easy |
 | 1855 | [Maximum Distance Between a Pair of Values](https://leetcode.com/problems/maximum-distance-between-a-pair-of-values) | [![C++](icons/cpp.svg "C++")](problems/1855.cpp) | Medium |
@@ -812,11 +816,13 @@ LeetCode Problems' Solutions
 | 2078 | [Two Furthest Houses With Different Colors](https://leetcode.com/problems/two-furthest-houses-with-different-colors) | [![C++](icons/cpp.svg "C++")](problems/2078.cpp) | Easy |
 | 2080 | [Range Frequency Queries](https://leetcode.com/problems/range-frequency-queries) | [![C++](icons/cpp.svg "C++")](problems/2080.cpp) | Medium |
 | 2081 | [Sum of k-Mirror Numbers](https://leetcode.com/problems/sum-of-k-mirror-numbers) | [![Go](icons/go.svg "Go")](problems/2081.go) | Hard |
+| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters) | [![C++](icons/cpp.svg "C++")](problems/2086.cpp) | Medium |
 | 2089 | [Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array) | [![C++](icons/cpp.svg "C++")](problems/2089.cpp) | Easy |
 | 2091 | [Removing Minimum and Maximum From Array](https://leetcode.com/problems/removing-minimum-and-maximum-from-array) | [![C++](icons/cpp.svg "C++")](problems/2091.cpp) | Medium |
 | 2092 | [Find All People With Secret](https://leetcode.com/problems/find-all-people-with-secret) | [![C++](icons/cpp.svg "C++")](problems/2092.cpp) | Hard |
 | 2094 | [Finding 3-Digit Even Numbers](https://leetcode.com/problems/finding-3-digit-even-numbers) | [![Go](icons/go.svg "Go")](problems/2094.go) | Easy |
 | 2095 | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list) | [![C++](icons/cpp.svg "C++")](problems/2095.cpp) | Medium |
+| 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs) | [![C++](icons/cpp.svg "C++")](problems/2097.cpp) | Hard |
 | 2099 | [Find Subsequence of Length K With the Largest Sum](https://leetcode.com/problems/find-subsequence-of-length-k-with-the-largest-sum) | [![Go](icons/go.svg "Go")](problems/2099.go) | Easy |
 | 2106 | [Maximum Fruits Harvested After at Most K Steps](https://leetcode.com/problems/maximum-fruits-harvested-after-at-most-k-steps) | [![C++](icons/cpp.svg "C++")](problems/2106.cpp) | Hard |
 | 2109 | [Adding Spaces to a String](https://leetcode.com/problems/adding-spaces-to-a-string) | [![Go](icons/go.svg "Go")](problems/2109.go) | Medium |
@@ -862,6 +868,7 @@ LeetCode Problems' Solutions
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers) | [![C++](icons/cpp.svg "C++")](problems/2235.cpp) | Easy |
 | 2236 | [Root Equals Sum of Children](https://leetcode.com/problems/root-equals-sum-of-children) | [![C++](icons/cpp.svg "C++")](problems/2236.cpp) | Easy |
 | 2243 | [Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string) | [![C++](icons/cpp.svg "C++")](problems/2243.cpp) | Easy |
+| 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference) | [![C++](icons/cpp.svg "C++")](problems/2256.cpp) | Medium |
 | 2257 | [Count Unguarded Cells in the Grid](https://leetcode.com/problems/count-unguarded-cells-in-the-grid) | [![C++](icons/cpp.svg "C++")](problems/2257.cpp) | Medium |
 | 2265 | [Count Nodes Equal to Average of Subtree](https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree) | [![C++](icons/cpp.svg "C++")](problems/2265.cpp) | Medium |
 | 2266 | [Maximum Candies Allocated to K Children](https://leetcode.com/problems/maximum-candies-allocated-to-k-children) | [![Go](icons/go.svg "Go")](problems/2266.go) | Medium |
@@ -869,7 +876,9 @@ LeetCode Problems' Solutions
 | 2270 | [Number of Ways to Split Array](https://leetcode.com/problems/number-of-ways-to-split-array) | [![Go](icons/go.svg "Go")](problems/2270.go) | Medium |
 | 2273 | [Find Resultant Array After Removing Anagrams](https://leetcode.com/problems/find-resultant-array-after-removing-anagrams) | [![C++](icons/cpp.svg "C++")](problems/2273.cpp) | Easy |
 | 2294 | [Partition Array Such That Maximum Difference Is K](https://leetcode.com/problems/partition-array-such-that-maximum-difference-is-k) | [![Go](icons/go.svg "Go")](problems/2294.go) | Medium |
+| 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array) | [![C++](icons/cpp.svg "C++")](problems/2295.cpp) | Medium |
 | 2300 | [Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions) | [![C++](icons/cpp.svg "C++")](problems/2300.cpp) | Medium |
+| 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement) | [![C++](icons/cpp.svg "C++")](problems/2301.cpp) | Hard |
 | 2302 | [Count Subarrays With Score Less Than K](https://leetcode.com/problems/count-subarrays-with-score-less-than-k) | [![Go](icons/go.svg "Go")](problems/2302.go) | Hard |
 | 2311 | [Longest Binary Subsequence Less Than or Equal to K](https://leetcode.com/problems/longest-binary-subsequence-less-than-or-equal-to-k) | [![Go](icons/go.svg "Go")](problems/2311.go) | Medium |
 | 2319 | [Check if Matrix Is X-Matrix](https://leetcode.com/problems/check-if-matrix-is-x-matrix) | [![Go](icons/go.svg "Go")](problems/2319.go) | Easy |
@@ -1168,6 +1177,7 @@ LeetCode Problems' Solutions
 | 3524 | [Find X Value of Array I](https://leetcode.com/problems/find-x-value-of-array-i) | [![C++](icons/cpp.svg "C++")](problems/3524.cpp) | Medium |
 | 3525 | [Find X Value of Array II](https://leetcode.com/problems/find-x-value-of-array-ii) | [![C++](icons/cpp.svg "C++")](problems/3525.cpp) | Hard |
 | 3531 | [Count Covered Buildings](https://leetcode.com/problems/count-covered-buildings) | [![C++](icons/cpp.svg "C++")](problems/3531.cpp) | Medium |
+| 3532 | [Path Existence Queries in a Graph I](https://leetcode.com/problems/path-existence-queries-in-a-graph-i) | [![C++](icons/cpp.svg "C++")](problems/3532.cpp) | Medium |
 | 3534 | [Path Existence Queries in a Graph II](https://leetcode.com/problems/path-existence-queries-in-a-graph-ii) | [![C++](icons/cpp.svg "C++")](problems/3534.cpp) | Hard |
 | 3536 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits) | [![C++](icons/cpp.svg "C++")](problems/3536.cpp) | Easy |
 | 3539 | [Find Sum of Array Product of Magical Sequences](https://leetcode.com/problems/find-sum-of-array-product-of-magical-sequences) | [![C++](icons/cpp.svg "C++")](problems/3539.cpp) | Hard |
@@ -1179,6 +1189,7 @@ LeetCode Problems' Solutions
 | 3551 | [Minimum Swaps to Sort by Digit Sum](https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum) | [![C++](icons/cpp.svg "C++")](problems/3551.cpp) | Medium |
 | 3558 | [Number of Ways to Assign Edge Weights I](https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-i) | [![C++](icons/cpp.svg "C++")](problems/3558.cpp) | Medium |
 | 3559 | [Number of Ways to Assign Edge Weights II](https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-ii) | [![C++](icons/cpp.svg "C++")](problems/3559.cpp) | Hard |
+| 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals) | [![C++](icons/cpp.svg "C++")](problems/3561.cpp) | Medium |
 | 3562 | [Maximum Profit from Trading Stocks with Discounts](https://leetcode.com/problems/maximum-profit-from-trading-stocks-with-discounts) | [![C++](icons/cpp.svg "C++")](problems/3562.cpp) | Hard |
 | 3567 | [Minimum Absolute Difference in Sliding Submatrix](https://leetcode.com/problems/minimum-absolute-difference-in-sliding-submatrix) | [![C++](icons/cpp.svg "C++")](problems/3567.cpp) | Medium |
 | 3568 | [Minimum Moves to Clean the Classroom](https://leetcode.com/problems/minimum-moves-to-clean-the-classroom) | [![C++](icons/cpp.svg "C++")](problems/3568.cpp) | Medium |
@@ -1229,7 +1240,7 @@ LeetCode Problems' Solutions
 | 3723 | [Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits) | [![C++](icons/cpp.svg "C++")](problems/3723.cpp) | Medium |
 | 3727 | [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares) | [![C++](icons/cpp.svg "C++")](problems/3727.cpp) | Medium |
 | 3731 | [Find Missing Elements](https://leetcode.com/problems/find-missing-elements) | [![C++](icons/cpp.svg "C++")](problems/3731.cpp) | Easy |
-| 3732 | [Path Existence Queries in a Graph I](https://leetcode.com/problems/path-existence-queries-in-a-graph-i) | [![C++](icons/cpp.svg "C++")](problems/3732.cpp) | Medium |
+| 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement) | [![C++](icons/cpp.svg "C++")](problems/3732.cpp) | Medium |
 | 3734 | [Lexicographically Smallest Palindromic Permutation Greater Than Target](https://leetcode.com/problems/lexicographically-smallest-palindromic-permutation-greater-than-target) | [![C++](icons/cpp.svg "C++")](problems/3734.cpp) | Hard |
 | 3736 | [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii) | [![C++](icons/cpp.svg "C++")](problems/3736.cpp) | Easy |
 | 3737 | [Count Subarrays With Majority Element I](https://leetcode.com/problems/count-subarrays-with-majority-element-i) | [![C++](icons/cpp.svg "C++")](problems/3737.cpp) | Medium |
@@ -1255,6 +1266,7 @@ LeetCode Problems' Solutions
 | 3876 | [Construct Uniform Parity Array II](https://leetcode.com/problems/construct-uniform-parity-array-ii) | [![C++](icons/cpp.svg "C++")](problems/3876.cpp) | Medium |
 | 3881 | [Maximum Subarray Sum With Length Divisible by K](https://leetcode.com/problems/maximum-subarray-sum-with-length-divisible-by-k) | [![C++](icons/cpp.svg "C++")](problems/3881.cpp) | Medium |
 | 3882 | [Minimum XOR Path in a Grid](https://leetcode.com/problems/minimum-xor-path-in-a-grid) | [![C++](icons/cpp.svg "C++")](problems/3882.cpp) | Medium |
+| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends) | [![C++](icons/cpp.svg "C++")](problems/3884.cpp) | Easy |
 | 3886 | [Sum of Sortable Integers](https://leetcode.com/problems/sum-of-sortable-integers) | [![C++](icons/cpp.svg "C++")](problems/3886.cpp) | Hard |
 | 3903 | [Smallest Stable Index I](https://leetcode.com/problems/smallest-stable-index-i) | [![C++](icons/cpp.svg "C++")](problems/3903.cpp) | Easy |
 | 3904 | [Smallest Stable Index II](https://leetcode.com/problems/smallest-stable-index-ii) | [![C++](icons/cpp.svg "C++")](problems/3904.cpp) | Medium |
@@ -1264,4 +1276,5 @@ LeetCode Problems' Solutions
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii) | [![C++](icons/cpp.svg "C++")](problems/3947.cpp) | Medium |
 | 3963 | [Create Grid With Exactly One Path](https://leetcode.com/problems/create-grid-with-exactly-one-path) | [![C++](icons/cpp.svg "C++")](problems/3963.cpp) | Easy |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters) | [![C++](icons/cpp.svg "C++")](problems/3970.cpp) | Medium |
+| 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement) | [![C++](icons/cpp.svg "C++")](problems/3983.cpp) | Medium |
 

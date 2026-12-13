@@ -1,88 +1,72 @@
-// Source: https://leetcode.com/problems/path-existence-queries-in-a-graph-i
-// Title: Path Existence Queries in a Graph I
+// Source: https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement
+// Title: Maximum Product of Three Elements After One Replacement
 // Difficulty: Medium
 // Author: Mu Yang <http://muyang.pro>
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-// You are given an integer `n` representing the number of nodes in a graph, labeled from 0 to `n - 1`.
+// You are given an integer array `nums`.
 //
-// You are also given an integer array `nums` of length `n` sorted in **non-decreasing** order, and an integer `maxDiff`.
+// You **must** replace **exactly one** element in the array with **any** integer value in the range `[-10^5, 10^5]` (inclusive).
 //
-// An **undirected **edge exists between nodes `i` and `j` if the **absolute** difference between `nums[i]` and `nums[j]` is **at most** `maxDiff` (i.e., `|nums[i] - nums[j]| <= maxDiff`).
+// After performing this single replacement, determine the **maximum possible product** of **any three** elements at **distinct indices** from the modified array.
 //
-// You are also given a 2D integer array `queries`. For each `queries[i] = [u_i, v_i]`, determine whether there exists a path between nodes `u_i` and `v_i`.
-//
-// Return a boolean array `answer`, where `answer[i]` is `true` if there exists a path between `u_i` and `v_i` in the `i^th` query and `false` otherwise.
+// Return an integer denoting the **maximum product** achievable.
 //
 // **Example 1:**
 //
 // ```
-// Input: n = 2, nums = [1,3], maxDiff = 1, queries = [[0,0],[0,1]]
-// Output: [true,false]
+// Input: nums = [-5,7,0]
+// Output: 3500000
 // Explanation:
-// - Query `[0,0]`: Node 0 has a trivial path to itself.
-// - Query `[0,1]`: There is no edge between Node 0 and Node 1 because `|nums[0] - nums[1]| = |1 - 3| = 2`, which is greater than `maxDiff`.
-// - Thus, the final answer after processing all the queries is `[true, false]`.
+// Replacing 0 with -10^5 gives the array `[-5, 7, -10^5]`, which has a product `(-5) * 7 * (-10^5) = 3500000`. The maximum product is 3500000.
 // ```
 //
 // **Example 2:**
 //
 // ```
-// Input: n = 4, nums = [2,5,6,8], maxDiff = 2, queries = [[0,1],[0,2],[1,3],[2,3]]
-// Output: [false,false,true,true]
+// Input: nums = [-4,-2,-1,-3]
+// Output: 1200000
 // Explanation:
-// The resulting graph is:
-// https://assets.leetcode.com/uploads/2025/03/25/screenshot-2025-03-26-at-122249.png
-// - Query `[0,1]`: There is no edge between Node 0 and Node 1 because `|nums[0] - nums[1]| = |2 - 5| = 3`, which is greater than `maxDiff`.
-// - Query `[0,2]`: There is no edge between Node 0 and Node 2 because `|nums[0] - nums[2]| = |2 - 6| = 4`, which is greater than `maxDiff`.
-// - Query `[1,3]`: There is a path between Node 1 and Node 3 through Node 2 since `|nums[1] - nums[2]| = |5 - 6| = 1` and `|nums[2] - nums[3]| = |6 - 8| = 2`, both of which are within `maxDiff`.
-// - Query `[2,3]`: There is an edge between Node 2 and Node 3 because `|nums[2] - nums[3]| = |6 - 8| = 2`, which is equal to `maxDiff`.
-// - Thus, the final answer after processing all the queries is `[false, false, true, true]`.
+// Two ways to achieve the maximum product include:
+// - `[-4, -2, -3]` → replace -2 with 10^5 → product = `(-4) * 10^5 * (-3) = 1200000`.
+// - `[-4, -1, -3]` → replace -1 with 10^5 → product = `(-4) * 10^5 * (-3) = 1200000`.
+// The maximum product is 1200000.
+// ```
+//
+// **Example 3:**
+//
+// ```
+// Input: nums = [0,10,0]
+// Output: 0
+// Explanation:
+// There is no way to replace an element with another integer and not have a 0 in the array. Hence, the product of all three elements will always be 0, and the maximum product is 0.
 // ```
 //
 // **Constraints:**
 //
-// - `1 <= n == nums.length <= 10^5`
-// - `0 <= nums[i] <= 10^5`
-// - `nums` is sorted in **non-decreasing** order.
-// - `0 <= maxDiff <= 10^5`
-// - `1 <= queries.length <= 10^5`
-// - `queries[i] == [u_i, v_i]`
-// - `0 <= u_i, v_i < n`
+// - `3 <= nums.length <= 10^5`
+// - `-10^5 <= nums[i] <= 10^5`
 //
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
+#include <algorithm>
 #include <vector>
+
 using namespace std;
 
-// Since the numbers are sorted, we only need to find the gaps and group the nodes.
 class Solution {
  public:
-  vector<bool> pathExistenceQueries(      //
-      const int n,                        //
-      const vector<int>& nums,            //
-      const int maxDiff,                  //
-      const vector<vector<int>>& queries  //
-  ) {
-    // Group
-    auto groups = vector<int>(n);
-    groups[0] = 0;
-    for (int i = 1; i < n; ++i) {
-      if (nums[i] - nums[i - 1] <= maxDiff) {
-        groups[i] = groups[i - 1];
-      } else {
-        groups[i] = groups[i - 1] + 1;
-      }
+  long long maxProduct(const vector<int>& nums) {
+    const int n = nums.size();
+
+    // Find max
+    int max1 = 0, max2 = 0;
+    for (int num : nums) {
+      num = abs(num);
+      if (max1 < num) swap(max1, num);
+      if (max2 < num) swap(max2, num);
     }
 
-    // Query
-    auto ans = vector<bool>();
-    ans.reserve(queries.size());
-    for (const auto& query : queries) {
-      int u = query[0], v = query[1];
-      ans.push_back(groups[u] == groups[v]);
-    }
-
-    return ans;
+    return (long long)(1e5) * max1 * max2;
   }
 };
