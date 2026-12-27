@@ -58,7 +58,7 @@
 
 using namespace std;
 
-// Divide and Conquer + Memo
+// Divide & Conquer + Memo
 //
 // Let DP[i, j] be the minimal score of vertices [i, ..., j]
 //

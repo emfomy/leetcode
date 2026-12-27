@@ -42,25 +42,25 @@ using namespace std;
 
 struct TreeNode {
   int val;
-  TreeNode *left;
-  TreeNode *right;
+  TreeNode* left;
+  TreeNode* right;
   TreeNode() : val(0), left(nullptr), right(nullptr) {}
   TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
-  TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
+  TreeNode(int x, TreeNode* left, TreeNode* right) : val(x), left(left), right(right) {}
 };
 
-// Divide and Conquer
+// Divide & Conquer
 //
 // inorder:  [left, root,  right]
 // preorder: [left, right, root]
 class Solution1 {
  public:
-  TreeNode *buildTree(vector<int> &inorder, vector<int> &postorder) {
+  TreeNode* buildTree(vector<int>& inorder, vector<int>& postorder) {
     int n = inorder.size();
     return build(inorder, postorder, n, 0, 0);
   }
 
-  TreeNode *build(vector<int> &inorder, vector<int> &postorder, int size, int inShift, int postShift) {
+  TreeNode* build(vector<int>& inorder, vector<int>& postorder, int size, int inShift, int postShift) {
     if (size == 0) return nullptr;
 
     auto rootVal = postorder[postShift + size - 1];
@@ -75,7 +75,7 @@ class Solution1 {
   }
 };
 
-// Divide and Conquer + Reverse iterator
+// Divide & Conquer + Reverse iterator
 //
 // inorder:  [left, root,  right]
 // preorder: [left, right, root]
@@ -83,11 +83,11 @@ class Solution2 {
   using Iter = vector<int>::const_reverse_iterator;
 
  public:
-  TreeNode *buildTree(vector<int> &inorder, vector<int> &postorder) {
+  TreeNode* buildTree(vector<int>& inorder, vector<int>& postorder) {
     return build(inorder.crbegin(), inorder.crend(), postorder.crbegin());
   }
 
-  TreeNode *build(Iter inBegin, Iter inEnd, Iter postBegin) {
+  TreeNode* build(Iter inBegin, Iter inEnd, Iter postBegin) {
     if (distance(inBegin, inEnd) <= 0) return nullptr;
 
     auto rootVal = *postBegin;
@@ -101,7 +101,7 @@ class Solution2 {
   }
 };
 
-// Divide and Conquer + Reverse iterator + Index map
+// Divide & Conquer + Reverse iterator + Index map
 //
 // inorder:  [left, root,  right]
 // preorder: [left, right, root]
@@ -112,7 +112,7 @@ class Solution3 {
   using IterMap = unordered_map<int, Iter>;
 
  public:
-  TreeNode *buildTree(vector<int> &inorder, vector<int> &postorder) {
+  TreeNode* buildTree(vector<int>& inorder, vector<int>& postorder) {
     auto inMap = IterMap();
     for (auto it = inorder.crbegin(); it != inorder.crend(); ++it) {
       inMap[*it] = it;
@@ -121,7 +121,7 @@ class Solution3 {
     return build(inorder.crbegin(), inorder.crend(), postorder.crbegin(), inMap);
   }
 
-  TreeNode *build(Iter inBegin, Iter inEnd, Iter postBegin, IterMap &inMap) {
+  TreeNode* build(Iter inBegin, Iter inEnd, Iter postBegin, IterMap& inMap) {
     if (distance(inBegin, inEnd) <= 0) return nullptr;
 
     auto rootVal = *postBegin;

@@ -58,7 +58,7 @@
 
 using namespace std;
 
-// Divide and Conquer
+// Divide & Conquer
 //
 // The first element (root) is fixed.
 //
@@ -146,7 +146,7 @@ class Solution {
   }
 };
 
-// Divide and Conquer
+// Divide & Conquer
 //
 // Instead of building the tree, we use array form instead.
 class Solution2 {
@@ -203,7 +203,7 @@ class Solution2 {
   }
 };
 
-// Divide and Conquer
+// Divide & Conquer
 //
 // Since N is small, we reuse the original array instead.
 class Solution3 {

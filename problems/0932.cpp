@@ -35,7 +35,7 @@
 
 using namespace std;
 
-// Divide and Conquer
+// Divide & Conquer
 //
 // We try to split [1, n] into odd and even numbers.
 // Say A are the even numbers and B are the odd numbers,
@@ -64,7 +64,7 @@ class Solution {
     return nums;
   }
 
-  void generate(vector<int> &nums, int n, int start, int multiply, int minus) {
+  void generate(vector<int>& nums, int n, int start, int multiply, int minus) {
     if (n == 1) {  // [1]
       nums[start] = 1 * multiply - minus;
       return;
